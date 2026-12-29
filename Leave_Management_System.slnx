@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Leave_Management_Identity/LMS_Identity.csproj" />
+  <Project Path="Leave_Management_Request/LMS_LeaveRequest_Management.csproj" />
+  <Project Path="Leave_Management_System/LMS_Leave_Configuration.csproj" />
+</Solution>

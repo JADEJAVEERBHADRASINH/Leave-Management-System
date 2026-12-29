@@ -1,0 +1,6 @@
+@Leave_Management_Request_HostAddress = http://localhost:5181
+
+GET {{Leave_Management_Request_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
